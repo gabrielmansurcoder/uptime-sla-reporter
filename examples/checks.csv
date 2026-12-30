@@ -1,0 +1,11 @@
+service,checked_at,status,response_ms
+portal-exemplo,2026-12-30T08:00:00-03:00,online,42
+portal-exemplo,2026-12-30T08:05:00-03:00,online,48
+portal-exemplo,2026-12-30T08:10:00-03:00,offline,
+portal-exemplo,2026-12-30T08:15:00-03:00,offline,
+portal-exemplo,2026-12-30T08:20:00-03:00,online,51
+api-exemplo,2026-12-30T08:00:00-03:00,online,88
+api-exemplo,2026-12-30T08:05:00-03:00,online,91
+api-exemplo,2026-12-30T08:10:00-03:00,online,85
+api-exemplo,2026-12-30T08:15:00-03:00,online,90
+api-exemplo,2026-12-30T08:20:00-03:00,online,87
